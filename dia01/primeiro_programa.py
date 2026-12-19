@@ -6,7 +6,7 @@
 
 # 1. Criando variáveis
 
-municipio = "Capanema"
+municipio = "Marabá"
 estado = "Pará"
 ano = 2025
 
@@ -57,3 +57,26 @@ print("\nOutro municipio:", outro_municipio)
 print("Risco climatico:", dados["risco_climatico"])
 
 print("\nAnalise concluida!")
+
+
+# =====================================
+# AULA 02 - ESTRUTURAS CONDICIONAIS
+# =====================================
+
+precipitacao = 45
+
+print("\nANALISE CLIMATICA")
+
+if precipitacao < 30:
+    print("Precipitacao baixa")
+else:
+    print("Precipitacao nao baixa")
+
+temperatura = 12
+
+print("\nANALISE CLIMATICA")
+
+if temperatura < 15:
+    print("temperatura baixa")
+else:
+    print("temperatura não baixa")
