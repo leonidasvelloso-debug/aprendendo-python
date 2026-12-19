@@ -1,0 +1,25 @@
+﻿# Ambientes virtuais Python
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Arquivos temporários Python
+__pycache__/
+*.py[cod]
+
+# Configurações privadas
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
