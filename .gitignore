@@ -23,3 +23,16 @@ Thumbs.db
 
 # VS Code
 .vscode/
+
+# Bloqueia planilhas reais, shapefiles e resultados exportados
+*.csv
+!dia01/projeto_agroclima/data/talhoes_portfolio_demo.csv
+*.xlsx
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+dia01/projeto_agroclima/app1.py
+.agents/
+.claude/
